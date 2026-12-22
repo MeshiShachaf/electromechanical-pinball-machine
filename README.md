@@ -44,5 +44,5 @@ To prevent sensor polling delays from slowing down flipper response times, the m
 ---
 
 ## Authors
-- *Meshi Shachaf** — [LinkedIn](https://www.linkedin.com/in/meshi-shachaf-mechanical-engineer/) | [GitHub](https://github.com/MeshiShachaf)
+- **Meshi Shachaf** — [LinkedIn](https://www.linkedin.com/in/meshi-shachaf-mechanical-engineer/) | [GitHub](https://github.com/MeshiShachaf)
 - **Jamie Kalb**
